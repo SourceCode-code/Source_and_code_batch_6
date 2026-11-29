@@ -68,13 +68,13 @@ console.log(Math.floor(-4.2));  //-5
 //Q8 --> A student writes this line to generate a random number between 1 and 10 :
     console.log(Math.floor(Math.random() * 10) + 1)
 //       Answer in comments :
-//       a) what is the SMALLEST value it can ever print ?---------------------------------------//2
+//       a) what is the SMALLEST value it can ever print ?---------------------------------------//1
 //       b) what is the LARGEST value it can ever print ?----------------------------------------//10
 //       c) can Math.random() itself ever return exactly 1 ? why not ?---------------------------//Math.random() always give values from 0 to 0.9999999... so it can't return exactly 1
 //       HINT -> Math.random() gives 0 to 0.999..., multiply by 10 -> 0 to 9.999...
 
 //Q9 --> Predict the output of the below code (write answer as comment, then run and verify)
-//       console.log(10.658912355.toFixed(2) + 10.658912355.toFixed(2))
+       console.log(10.658912355.toFixed(2) + 10.658912355.toFixed(2))  //10.6610.66
 //       HINT -> what does the + symbol do when BOTH sides are strings ?
 //       (this one catches even experienced developers)
 
@@ -85,12 +85,25 @@ console.log(Math.floor(-4.2));  //-5
 //        Print the value of each dice and the combined total.
 //        If the total is 12, also print "DOUBLE SIX!".
 //        HINT -> each dice = Math.floor(Math.random() * 6) + 1
+let dice1 = Math.floor(Math.random()*6)+1;
+let dice2 = Math.floor(Math.random()*6)+1;
+console.log("Dice1:"+dice1,"", "Dice2:"+dice2);
+console.log("Total=", dice1+dice2);
+let total = dice1+dice2;
+if(total===12){
+    console.log("DOUBLE SIX!");
+}
+
 
 //Q11 --> Write a function randomBetween(min, max) that returns a random INTEGER
 //        between min and max (both included). Test it 3 times with (10, 20).
 //        HINT -> lecture golden formula -> Math.floor(Math.random() * (max - min + 1)) + min
 //        Challenge -> explain in comments WHY we use (max - min + 1) and not (max - min) ?
 //        (what would go wrong at the highest end if we removed the +1 ?)
+
+let R= Math.floor(Math.random()*(20-10+1))+10;
+console.log(R);
+
 
 //Q12 --> Write a function randomFloat(min, max) that returns a random FLOAT between min and max,
 //        rounded to 1 decimal place.
