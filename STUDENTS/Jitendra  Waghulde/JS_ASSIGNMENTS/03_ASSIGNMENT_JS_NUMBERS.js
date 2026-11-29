@@ -11,6 +11,12 @@
 //Q1 --> Declare one integer variable and one floating (decimal) variable of your choice.
 //       Print both values AND their datatypes using typeof.
 //       HINT -> in JS there is NO separate int/float. what does typeof give for BOTH ?
+let a = 10, b= 23.99;
+
+console.log(a);  //o/p- 10
+console.log(b);   //o/p- 23.99
+console.log(typeof (a));  //o/p- number
+console.log(typeof (b));   //o/p- number
 
 //Q2 --> A shopkeeper wants to display a price in exact 2 decimal places.
 //       let price = 499.5
@@ -18,42 +24,53 @@
 //       HINT -> which method formats decimals ? and what datatype does it RETURN ?
 //       (getting the datatype wrong here is the most common mistake students make)
 
+let price = 499.5;
+console.log(typeof(price.toFixed(2)));
+
 //Q3 --> Predict the output of the below code (write answer as comment, then run and verify)
-//       console.log(Math.floor(10.2), Math.ceil(10.2), Math.round(10.2))
-//       console.log(Math.floor(10.5), Math.ceil(10.5), Math.round(10.5))
-//       console.log(Math.floor(10.9), Math.ceil(10.9), Math.round(10.9))
+       console.log(Math.floor(10.2), Math.ceil(10.2), Math.round(10.2))  //o/p- 10, 11, 10
+       console.log(Math.floor(10.5), Math.ceil(10.5), Math.round(10.5))  //o/p- 10, 11, 11
+      console.log(Math.floor(10.9), Math.ceil(10.9), Math.round(10.9))  //o/p- 10, 11, 11
 //       HINT -> floor = down, ceil = up, round = nearest (.5 and above goes UP)
 
 //Q4 --> INTERVIEW QUESTION -> Math.round() and .toFixed() BOTH look like they "round".
 //       Write the difference between them in comments (minimum 3 points).
 //       Think about : prefix (Math. or not), return type, what each one is used for.
 
+/* 1.Math.round always written with prefix Math.
+2. Math.round always returns a return type number.
+3. Math.round converts decimal into integer
+1.Unlinke Math.round(), for .toFixed() do not need a prefix Math.
+2. .toFixed() always return a data type as String.
+3. .toFixed() used to round the decimal into fixed decimal position.*/
+
 // ------------------- SECTION B : PREDICT THE OUTPUT -------------------
 
 //Q5 --> Predict the output of the below code (write answer as comment, then run and verify)
-//       console.log(Math.floor(-4.2))
-//       console.log(Math.ceil(-4.8))
-//       console.log(Math.round(-4.5))
+
+console.log(Math.floor(-4.2));  //-5
+       console.log(Math.ceil(-4.8))   //-4
+       console.log(Math.round(-4.5))  //-4
 //       HINT -> floor and ceil do NOT care about "closeness". floor always goes to the LOWER
 //       integer, ceil always goes to the HIGHER integer. Think on a number line, not by size.
 
 //Q6 --> Predict the output of the below code (write answer as comment, then run and verify)
-//       let price = 99.99
-//       console.log(Math.floor(price), Math.ceil(price), Math.round(price), price.toFixed(1))
+       let prices = 99.99
+       console.log(Math.floor(prices), Math.ceil(prices), Math.round(prices), prices.toFixed(1))  //99, 100, 100, (100.0 this is not a number, its a string as .toFixed freturns a string) 
 //       HINT -> one of these four outputs is NOT a number. which one ? how can you tell from the console ?
 
 //Q7 --> Predict the output of the below code (write answer as comment, then run and verify)
-//       let x = 10.658912355
-//       console.log(x.toFixed(2))
-//       console.log(x)
+     let x = 10.658912355
+       console.log(x.toFixed(2))  //10.66
+       console.log(x)             //10.658912355 .tofixed give back a new value and does not change original value
 //       HINT -> does toFixed() CHANGE the original variable or only give back a new value ?
 
 //Q8 --> A student writes this line to generate a random number between 1 and 10 :
-//       console.log(Math.floor(Math.random() * 10) + 1)
+    console.log(Math.floor(Math.random() * 10) + 1)
 //       Answer in comments :
-//       a) what is the SMALLEST value it can ever print ?
-//       b) what is the LARGEST value it can ever print ?
-//       c) can Math.random() itself ever return exactly 1 ? why not ?
+//       a) what is the SMALLEST value it can ever print ?---------------------------------------//2
+//       b) what is the LARGEST value it can ever print ?----------------------------------------//10
+//       c) can Math.random() itself ever return exactly 1 ? why not ?---------------------------//Math.random() always give values from 0 to 0.9999999... so it can't return exactly 1
 //       HINT -> Math.random() gives 0 to 0.999..., multiply by 10 -> 0 to 9.999...
 
 //Q9 --> Predict the output of the below code (write answer as comment, then run and verify)
