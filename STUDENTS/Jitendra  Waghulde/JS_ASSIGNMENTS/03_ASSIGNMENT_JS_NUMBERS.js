@@ -100,10 +100,30 @@ if(total===12){
 //        HINT -> lecture golden formula -> Math.floor(Math.random() * (max - min + 1)) + min
 //        Challenge -> explain in comments WHY we use (max - min + 1) and not (max - min) ?
 //        (what would go wrong at the highest end if we removed the +1 ?)
+function randomBetween(min, max){
+ return Math.floor(Math.random()*(max-min+1))+min;
+}
+console.log(randomBetween(10, 20));
+console.log(randomBetween(10, 20));
+console.log(randomBetween(10, 20));
+/*
+Why (max - min + 1)?
 
-let R= Math.floor(Math.random()*(20-10+1))+10;
-console.log(R);
+For 10 to 20, which have min and max values are included then we need:
+10,11,12,13,14,15,16,17,18,19,20
 
+There are 11 possible values.
+
+20 - 10 + 1 = 11
+
+If we remove +1:
+Math.floor(Math.random() * (max - min)) + min
+
+The range becomes:
+10 to 19
+
+whrere only the min value is included but the max value (20) would never be generated.
+*/
 
 //Q12 --> Write a function randomFloat(min, max) that returns a random FLOAT between min and max,
 //        rounded to 1 decimal place.
@@ -111,15 +131,33 @@ console.log(R);
 //        HINT -> here you do NOT need Math.floor... think WHY floats must stay as they are,
 //        and which method is used at the END to fix the decimal places.
 
+function randomFloat(min, max){
+       return (Math.random()*(max-min+1)+min).toFixed(1);
+}
+console.log(randomFloat(5.5, 9.3));
+
 //Q13 --> Write a function roundTo5(num) that rounds ANY number to the NEAREST multiple of 5.
 //        Example -> roundTo5(28) -> 30 | roundTo5(32) -> 30 | roundTo5(37) -> 35
 //        HINT -> Math.round() rounds to the nearest INTEGER. how do you make 5 behave like 1 ?
 //        (divide by 5 first, round, then ...?)
 
+function roundTo5(N){
+       return Math.round(N/5)*5;
+}
+console.log(roundTo5(28));
+console.log(roundTo5(32));
+console.log(roundTo5(37));
+
 //Q14 --> Write a program to generate a random 4-digit OTP.
 //        Rules -> OTP must be between 1000 and 9999 (never 3 digits).
 //        Print it as "Your OTP is : XXXX"
 //        HINT -> use the golden formula from Q11 with min = 1000, max = 9999
+
+function randomOtp(min, max){
+       return Math.floor(Math.random()*(max-min-1)+min+1);
+}
+
+console.log("Your OTP is :", randomOtp(1000,9999));
 
 //Q15 --> Write a program to generate a random INDIAN mobile number.
 //        Rules -> total 10 digits, first digit must be 6, 7, 8 or 9.
