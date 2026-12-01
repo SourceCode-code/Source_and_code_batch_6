@@ -1,4 +1,4 @@
-//ASYNC AND AWAIT ->
+// ASYNC AND AWAIT ->
 /* 
 Async and Await are two keywords used to handle async operation 
 
@@ -18,7 +18,7 @@ console.log(hello())
 
 // note async function will always return a promise 
 
-// Await keyword is used to settle the promsie return by the async keyword
+// Await keyword is used to settle the promise returned by the async keyword
 
 
 async function Sayhello() {
@@ -30,18 +30,18 @@ async function Sayhello() {
 Sayhello()
 
 
-//promsie and async and await difference 
+// Promise and async/await difference 
 
-function get_user() {
-    return new Promise((reslove) => {
+function getUser() {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            reslove("siddhant")
+            resolve("siddhant")
         }, 2000)
     })
 }
 
 
-get_user().then((user) => {
+getUser().then((user) => {
     console.log(user)
 })
 
@@ -49,10 +49,10 @@ get_user().then((user) => {
 // ASYNC AND AWAIT 
 
 /*
-function get_user(){
-    return new Promise((reslove)=>{
+function getUser(){
+    return new Promise((resolve)=>{
         setTimeout(()=>{
-            reslove("siddhant")
+            resolve("siddhant")
         },2000)
     })
 }
@@ -73,7 +73,7 @@ display_user()
 promise  
 use .then()
 use .catch()
-long chaning becomes diffcult to manage and read 
+long chaining becomes difficult to manage and read 
 
 
 
@@ -86,7 +86,7 @@ async and await
 
 use await
 try and catch 
-easier to understand squentiol flow 
+easier to understand sequential flow 
 */
 
 
@@ -101,42 +101,42 @@ easier to understand squentiol flow
 
 
 
-function Opening_ZOmato(user) {
-    return new Promise((reslove) => {
+function openingZomato(user) {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log(` The App is opened now for ${user}`)
-            reslove(user)
+            console.log(`The App is opened now for ${user}`)
+            resolve(user)
         }, 6000);
     })
 }
 
 
 
-function Select_resturant(user) {
-    return new Promise((reslove) => {
+function selectRestaurant(user) {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log(`  ${user}select a new restrant`)
-            reslove(user)
+            console.log(` ${user} selects a new restaurant`)
+            resolve(user)
         }, 8000);
     })
 }
 
 
-function adding_dish(user) {
-    return new Promise((reslove) => {
+function addingDish(user) {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log(` ${user} has added his dish`)
-            reslove(user)
+            console.log(` ${user} has added the dish`)
+            resolve(user)
         }, 2000);
     })
 }
 
 
 function payment(user) {
-    return new Promise((reslove) => {
+    return new Promise((resolve) => {
         setTimeout(() => {
-            console.log(`  ${user} payment is successfull`)
-            reslove(user)
+            console.log(` ${user} payment is successful`)
+            resolve(user)
         }, 10000);
     })
 }
@@ -163,25 +163,25 @@ Opening_ZOmato("x").then(Select_resturant).then(adding_dish).then(payment).then(
 
 // async and await 
 
-async function order_form_zomato(user) {
+async function orderFromZomato(user) {
     console.log("process has started")
-    await Opening_ZOmato(user)
-    await Select_resturant(user)
-    await adding_dish(user)
+    await openingZomato(user)
+    await selectRestaurant(user)
+    await addingDish(user)
     await payment(user)
     console.log("the process has been completed ")
 }
 
-order_form_zomato("sid")
+orderFromZomato("sid")
 
 
-order_form_zomato("vaibhav")
+orderFromZomato("vaibhav")
 
 
-    // playwright -> 
+    // Playwright -> 
     // call stack 
     // web api 
-    // calllback qaue 
+    // Callback queue 
     // event loops 
 
 
@@ -204,10 +204,10 @@ order_form_zomato("vaibhav")
     
     test("verify login ",async({page})=>{
         
-        // open a weboiste 
+        // open a website 
         await page.goto("url")
     
-        //eneter username 
+        // enter username 
     await page.locator("userelement").fill("username")    
         })
     
@@ -217,7 +217,7 @@ order_form_zomato("vaibhav")
     test("verify login ",({page})=>{
         
     page.goto(url).then((messsgae)=>{
-        reslove(message)}).catch((error)=>{
+        resolve(message)}).catch((error)=>{
             reject(error)})
         
         })
@@ -231,3 +231,101 @@ order_form_zomato("vaibhav")
     */
 
 
+// Async and Await vs Promise Chaining
+
+// Promise chaining
+function getUserPromise() {
+    return new Promise((resolve) => {
+        setTimeout(() => resolve("siddhant"), 2000)
+    })
+}
+
+getUserPromise()
+    .then((user) => {
+        console.log("Promise then:", user)
+        return user.toUpperCase()
+    })
+    .then((uppercaseUser) => {
+        console.log("Promise then chained:", uppercaseUser)
+    })
+    .catch((error) => {
+        console.log("Promise catch:", error)
+    })
+
+
+// Async/await equivalent
+async function getUserAsync() {
+    try {
+        const user = await getUserPromise()
+        console.log("Async/await:", user)
+        const uppercaseUser = user.toUpperCase()
+        console.log("Async/await chained:", uppercaseUser)
+    } catch (error) {
+        console.log("Async/await catch:", error)
+    }
+}
+
+getUserAsync()
+
+
+// Async/Await with try/catch error handling
+
+async function fetchUserData(userId) {
+    try {
+        // Simulate API call
+        const user = await new Promise((resolve) => {
+            setTimeout(() => resolve({ id: userId, name: "John Doe", email: "john@example.com" }), 1000)
+        })
+        
+        // Validate user data
+        if (!user.name) {
+            throw new Error("User name is required")
+        }
+        
+        // Return formatted user data
+        return {
+            id: user.id,
+            name: user.name,
+            email: user.email,
+            formatted: `User: ${user.name} (${user.email})`
+        }
+    } catch (error) {
+        console.error("Error fetching user data:", error.message)
+        throw error // Re-throw to allow caller to handle it
+    }
+}
+
+// Using the function
+async function runExample() {
+    try {
+        const user = await fetchUserData(123)
+        console.log("Success:", user.formatted)
+    } catch (error) {
+        console.error("Failed:", error.message)
+    }
+}
+
+runExample()
+
+
+// Difference between Promise and async/await
+
+console.log("\n--- Difference between Promise and async/await ---\n")
+
+// Promise way
+function getUserWithPromise(userId) {
+    return new Promise((resolve) => {
+        setTimeout(() => resolve(`User ${userId}`), 1000)
+    })
+}
+
+// Async/await way
+async function getUserWithAsyncAwait(userId) {
+    return await new Promise((resolve) => {
+        setTimeout(() => resolve(`User ${userId}`), 1000)
+    })
+}
+
+// Both work the same way, but async/await is often more readable for complex flows
+getUserWithPromise(1).then(console.log)
+getUserWithAsyncAwait(2).then(console.log)

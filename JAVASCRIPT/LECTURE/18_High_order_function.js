@@ -1,6 +1,6 @@
-//HIGH ORDER FUNCTION --> HIGH ORDER FUNCTION ARE THE FUNCTION WHICH TAKE OTHER FUNCTION AS PARAMETER OR RETURN TYPE IS CALLED AS HIGH ORDER FUNCTION 
+// HIGH ORDER FUNCTION --> HIGH ORDER FUNCTIONS ARE FUNCTIONS THAT TAKE OTHER FUNCTIONS AS PARAMETER OR RETURN A FUNCTION 
 
-// 1 CALLBACK FUNCTION  ->A function where the  input parameter is another function is called call-back function
+// 1 CALLBACK FUNCTION -> A function where the input parameter is another function is called a callback function
 
 // example
 
@@ -26,11 +26,11 @@ console.log(get_cube(add,2))
 
 //callback hell() -->
 
-// 2 RETURNING FUNCTION -> A function whose output is a function it is called retruning function 
+// 2 RETURNING FUNCTION -> A function whose output is a function is called a returning function 
 
 const first = (n)=>{
     const second = (m)=>{
-        const thrid=(l)=>{
+        const third=(l)=>{
             return n+m+l
         }
         return thrid
@@ -43,16 +43,16 @@ console.log(first(1)(2)(3))
 
 
 
-// note this two high order function above are bit outdated 
+// note these two high order functions above are a bit outdated 
 
 // setInterval() -to take the output of the function at certain interval 
 // setTimeout() -to take dealy of showing the output by given amount of time 
 
 
 
-//setInterval() -> the gobal method which takes callback function as a parameter and duration as parameter 
+// setInterval() -> the global method which takes callback function as a parameter and duration as parameter 
 
-// synatx   setInterval(callback(),timeinterval)
+// syntax   setInterval(callback, timeInterval)
 
 
 setInterval(function hello(){
@@ -75,7 +75,7 @@ setTimeout(function hello(){
 
 // usecase in real world 
 
-// creation a script where a function is trigger every 3 sec sayiong hello welcome and after 10 sec it will stop 
+// create a script where a function triggers every 3 sec saying hello welcome and after 10 sec it will stop 
 
 
 let interval =setInterval(()=>{
@@ -83,9 +83,55 @@ let interval =setInterval(()=>{
 },3000)
 
 setTimeout(()=>{
-    clearInterval(interval) // this is used to stop set intevral 
+    clearInterval(interval) // this is used to stop set interval 
     console.log("lets learn !")
 },10000)
+
+
+// Array High-Order Functions: map, filter, reduce
+
+const numbers = [1, 2, 3, 4, 5]
+
+// map() -> transforms each element
+const doubled = numbers.map(n => n * 2)
+console.log(doubled) // [2, 4, 6, 8, 10]
+
+// filter() -> filters elements based on condition
+const evens = numbers.filter(n => n % 2 === 0)
+console.log(evens) // [2, 4]
+
+// reduce() -> reduces array to single value
+const sum = numbers.reduce((acc, n) => acc + n, 0)
+console.log(sum) // 15
+
+// forEach() -> executes function for each element
+numbers.forEach(n => console.log(n)) // 1 2 3 4 5
+
+
+// Practical example: Process user data
+
+const users = [
+    { name: "Alice", age: 25, active: true },
+    { name: "Bob", age: 30, active: false },
+    { name: "Charlie", age: 35, active: true }
+]
+
+// Get names of active users
+const activeUserNames = users
+    .filter(u => u.active)
+    .map(u => u.name)
+
+console.log(activeUserNames) // ["Alice", "Charlie"]
+
+
+// Chaining high-order functions
+
+const result = numbers
+    .filter(n => n > 2)
+    .map(n => n * 10)
+    .reduce((acc, n) => acc + n, 0)
+
+console.log(result) // 70 (30 + 40)
 
 
 // sync 

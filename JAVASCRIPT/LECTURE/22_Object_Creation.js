@@ -1,14 +1,15 @@
-//OOPS -> object oriented progaraming structure 
+//OOP -> Object-Oriented Programming Structure 
 
-//OBJECT --> object is descriptive data type which is used to store data in key and value pair 
+//OBJECT -> Object is a descriptive data type used to store data in key-value pairs 
 
+// Object literal -> create object manually by declaring them
 let user_info = {
     name:"luffy",
     age:26,
-    role:"software enginner"
+    role:"software engineer"
 }
 
-console.log(user_info) //{ name: 'luffy', age: 26, role: 'software enginner' }
+console.log(user_info) //{ name: 'luffy', age: 26, role: 'software engineer' }
 
 // object literal -> create object mannualy by delacring them 
 
@@ -33,14 +34,14 @@ function User_Details(name,age,role){
 
 let user_1 = new User_Details("user_1",45,"lead")
 
-let user_2 = new User_Details("user_2",25,"assxcoitae")
+let user_2 = new User_Details("user_2",25,"assistant")
 
 console.log(user_1)
 console.log(user_2)
 
 
 //User_Details { name: 'user_1', age: 45, role: 'lead' }
-// User_Details { name: 'user_2', age: 25, role: 'assxcoitae' }
+// User_Details { name: 'user_2', age: 25, role: 'assistant' }
 
 // 2 FACTORY FUNCTIONS  --> 
 
@@ -56,7 +57,7 @@ function User_Info(name,age,role){
 
 let user_info_1 = new User_Info("user_1",45,"lead")
 
-let user_info_2 = new User_Info("user_2",25,"assxcoitae")
+let user_info_2 = new User_Info("user_2",25,"assistant")
 
 console.log(user_info_1) 
 console.log(user_info_2)
@@ -64,7 +65,7 @@ console.log(user_info_2)
 /**
  * 
 { name: 'user_1', age: 45, role: 'lead' }
-{ name: 'user_2', age: 25, role: 'assxcoitae' }
+{ name: 'user_2', age: 25, role: 'assistant' }
  */
 
 

@@ -1,18 +1,18 @@
 // SYNC AND ASYNC 
 
-// JS is sync by nature its sync  ->  the code gets excuted line by line 
+// JS is sync by nature -> the code gets executed line by line 
 
 console.log("hello")
 console.log("world")
 console.log("lets start ")
 console.log("with our journey ")
 
-// ASYNC -> code the which easy to complie get exceuted first 
+// ASYNC -> code that takes time to complete gets executed first 
 
-// what ever comes first get excueted frist 
+// whatever comes first gets executed first 
 
-// js is sync lanague but due heacvy function and timeout and wait while handling bulid a big application or tool 
-// becomes async 
+// JS is sync language but due to heavy functions and timeouts while building big applications 
+// JS becomes async 
 
 
 
