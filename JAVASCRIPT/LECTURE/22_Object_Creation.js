@@ -11,19 +11,79 @@ let user_info = {
 
 console.log(user_info) //{ name: 'luffy', age: 26, role: 'software engineer' }
 
-// object literal -> create object mannualy by delacring them 
+// object literal -> create object manually by declaring them 
 
 
 // methods to create objects in js 
 
-// 1 function constructor--> 
+// 1. Function Constructor 
 
 
 
 /**
- * this -> this keyword is a refer point . it refers to the scope of the object currently calling ( calling the context)
- * constructor ->its specail keyword which is used to create or initalize
+ * this -> this keyword refers to the object it belongs to.
+ * It varies depending on where it is used:
+ * - In a method: refers to the owner object
+ * - Alone: refers to the global object (window in browsers, global in Node)
+ * - In a function: depends on strict mode (undefined in strict, global otherwise)
+ * - In a constructor: refers to the newly created instance
+ *
+ * Example: this in an object method
  */
+let person = {
+    firstName: "John",
+    lastName: "Doe",
+    fullName: function() {
+        return this.firstName + " " + this.lastName;
+    }
+};
+console.log(person.fullName()); // "John Doe" (this = person object)
+
+/**
+ * constructor -> a special function for creating and initializing objects
+ * when used with the "new" keyword, it:
+ * 1. Creates a new empty object
+ * 2. Binds this to the new object
+ * 3. Executes the function code
+ * 4. Returns the new object
+ *
+ * Example: Constructor function for creating person objects
+ */
+function Person(firstName, lastName, age) {
+    this.firstName = firstName;
+    this.lastName = lastName;
+    this.age = age;
+    
+    this.fullName = function() {
+        return this.firstName + " " + this.lastName;
+    };
+}
+
+let person1 = new Person("Alice", "Smith", 25);
+let person2 = new Person("Bob", "Johnson", 30);
+
+console.log(person1.fullName()); // "Alice Smith"
+console.log(person2.fullName()); // "Bob Johnson"
+console.log(person1 instanceof Person); // true
+
+/**
+ * Example: Using this alone (global context in non-strict mode)
+ * In browsers: this === window
+ * In Node: this === global
+ */
+console.log((function() { return this; })()); // window (or global in Node) - depends on strict mode
+
+/**
+ * Example: this in regular function (non-method)
+ * In strict mode: this is undefined
+ * In non-strict mode: this is the global object
+ */
+"use strict";
+console.log((function() { return this; })); // undefined in strict mode
+
+// Exit strict mode for demo
+/* global */
+
 
 function User_Details(name,age,role){
     this.name = name,
@@ -73,7 +133,7 @@ console.log(user_info_2)
 
 /**
  * class is more than object its a blueprint to create / get object and its methods
- * class defines the behaviuor of the object and object will reperst its parent class
+ * class defines the behavior of the object and object will represents its parent class
  * 
  */
 
