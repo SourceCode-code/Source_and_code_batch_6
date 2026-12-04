@@ -21,7 +21,7 @@ console.log(typeof (b));   //o/p- number
 console.log("-----------------------------------------------------------------------------------");
 
 //Q2 --> A shopkeeper wants to display a price in exact 2 decimal places.
-//       let price = 499.5
+//       let price = 499.5git
 //       Print the price in 2 decimal format, and ALSO print the datatype of that formatted value.
 //       HINT -> which method formats decimals ? and what datatype does it RETURN ?
 //       (getting the datatype wrong here is the most common mistake students make)
