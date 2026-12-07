@@ -295,4 +295,70 @@ console.log(emp_002)
 emp_002.salary
 
 
-// static --> -
+// static methods 
+// Static is keyword used to define amethod that bleongs dirtectly to the class ranther than individual objects 
+
+/*
+
+normal maethod in class  --> applies to object (called using a object )
+static method in class --> applies to that class (called using classname )
+
+*/
+
+
+class User_info{
+    constructor(fn,ln,age){
+        this.fn=fn
+        this.ln=ln
+        this.age=age
+    }
+
+    showname(){
+        console.log(`${this.fn} ${this.ln} `)
+    }
+
+    static showDate(){
+        let date = new Date()
+
+        let curdate= `${date.getDate()}/${date.getMonth()+1}/${date.getFullYear()}`
+        console.log(curdate)
+    }
+}
+
+
+let obj_1 = new User_info("jhon","doe","24")
+
+obj_1.showname()
+
+User_info.showDate() //7/12/2026
+
+// static methods will not be applicable to instances of class (object produce form the class)
+
+
+
+// OBJECT - ORIENTED PROGRAMMING (OOP)
+/*
+OOP stands for OBJECT ORINETED PROGRAMMING 
+
+It is programming approach where we orgainze code using object and classes.
+
+OOP  helps us 
+
+Reusable
+Maintainable
+organized 
+scalable
+easier to manage the code 
+
+JS SUPPORTS FOUR MAJOR PILLARS OF OOP
+
+1 Inheritance 
+2 Encapsulation
+3 Abstrcation
+4 Polymorphism 
+
+
+
+*/
+
+
