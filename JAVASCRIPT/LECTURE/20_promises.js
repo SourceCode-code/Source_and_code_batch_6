@@ -4,7 +4,7 @@
 // REJECTED
 // PENDING STATE
 
-// ON BASIS OF THESE HUMAN PROMISES ARE BULIT 
+// ON BASIS OF THESE HUMAN PROMISES ARE BUILT 
 
 // WHAT IS A PROMISE? PROMISES ARE USED TO CONVERT ASYNC CODE TO SYNC CODE 
 // THERE ARE 3 STATES OF PROMISES 
@@ -100,8 +100,8 @@ function payment(user) {
 Account_creation("sid",()=>{
     verify_account("sid",()=>{
         suggest_content("sid",()=>{
-            uplaod_content("sid",()=>{
-               console.log("program has eneded") 
+            upload_content("sid",()=>{
+               console.log("program has ended") 
             })
         })
     })
@@ -212,7 +212,7 @@ async function exampleWithFinally() {
 exampleWithFinally() 
 
 
-let withdrawalMoney = new Promise((reslove, reject) => {
+let withdrawalMoney = new Promise((resolve, reject) => {
 
     let balance = 100000
     let amount = 500000
@@ -234,9 +234,9 @@ withdrawalMoney.then((result)=>{console.log(result)}).catch((error)=>{console.lo
 
 /**
  * promise() -> this will excute a single promsie
- * promsie.all() --> this will excute mutliple promsie at same tine but will only give when everything is success
- * promsie.race() --> it will excute mutilple promise at same time but give the output of who ever finshes first 
- * promise.allSettled() -->it will excute mutilple promise at same time and will tell me what happend at every step 
+ * Promise.all() --> this will execute multiple Promises at the same time but will only give when everything is success
+ * Promise.race() --> it will execute multiple Promises at the same time but give the output of who finishes first 
+ * Promise.allSettled() --> it will execute multiple Promises at the same time and will tell me what happened at every step 
  * 
  */
 

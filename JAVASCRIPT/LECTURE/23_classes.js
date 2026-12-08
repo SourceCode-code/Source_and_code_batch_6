@@ -1,7 +1,7 @@
 // WHAT IS A CLASS ?
 
 /*
-A class is blueprint or template used to create multiple objects with similair properties and methods
+A class is blueprint or template used to create multiple objects with similar properties and methods
 
 
 
@@ -11,7 +11,7 @@ properties - Data or characteristic of an object
 methods - Action or behaviour of an object
 constructor -> Special method used to initialize an object
 
-NOTE:- A class is not itself an object,but it is a template form which we create objects.
+NOTE:- A class is not itself an object,but it is a template from which we create objects.
 */
 
 
@@ -42,7 +42,7 @@ class CLassName {
 /*
 A constructor is special method inside class
 
-it autaomatically called whenever we create a new object using new keyword 
+it automatically called whenever we create a new object using new keyword 
 
 it is mainly used to initilaize the properties of an object 
 
@@ -74,7 +74,7 @@ class Details {
     }
 }
 
-let user_1 = new Details("jhon", "michel", "Doe")
+let user_1 = new Details("john", "michel", "Doe")
 
 console.log(user_1)
 
@@ -85,7 +85,7 @@ fn = value recvied through constructor parameter
 */
 
 
-let user_2 = new Details("jhon", "jack", "Doe")
+let user_2 = new Details("john", "jack", "Doe")
 
 let user_3 = new Details("jack", "fin", "Doe")
 
@@ -326,7 +326,7 @@ class User_info{
 }
 
 
-let obj_1 = new User_info("jhon","doe","24")
+let obj_1 = new User_info("john","doe","24")
 
 obj_1.showname()
 
@@ -338,7 +338,7 @@ User_info.showDate() //7/12/2026
 
 // OBJECT - ORIENTED PROGRAMMING (OOP)
 /*
-OOP stands for OBJECT ORINETED PROGRAMMING 
+OOP stands for OBJECT ORIENTED PROGRAMMING 
 
 It is programming approach where we orgainze code using object and classes.
 

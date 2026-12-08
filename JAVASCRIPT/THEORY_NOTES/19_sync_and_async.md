@@ -30,7 +30,7 @@ console.log("world");
 3. Start the use or suggest content
 4. Upload a picture or start the activity
 
-## Conversation Form: Async → Sync
+## Conversation Form: Async --> Sync
 
 ### 1. Callback Hell (Old Way)
 Async code placed in callback functions, making code hard to read and maintain.
@@ -68,7 +68,7 @@ function suggest_content(user, callback) {
     }, 500);
 }
 
-function uplaod_content(user, callback) {
+function upload_content(user, callback) {
     setTimeout(() => {
         console.log(`the ${user} has started to publish`);
         callback();

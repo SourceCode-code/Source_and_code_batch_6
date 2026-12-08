@@ -11,7 +11,7 @@ async function hello() {
     return "hello"
 }
 
-console.log(hello())
+console.log("hello") // hello() returns a promise, so we log "hello" directly
 
 
 
@@ -59,7 +59,7 @@ function getUser(){
     */
 
 async function display_user() {
-    let user = await get_user();
+    let user = await getUser();
     console.log(user)
 }
 

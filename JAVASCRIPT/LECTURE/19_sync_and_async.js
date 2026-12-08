@@ -4,7 +4,7 @@
 
 console.log("hello")
 console.log("world")
-console.log("lets start ")
+console.log("let's start ")
 console.log("with our journey ")
 
 // ASYNC -> code that takes time to complete gets executed first 
@@ -22,7 +22,7 @@ console.log("with our journey ")
  * //1 CREATION OF USER ACCOUNT 
  * //2 VERIFY YOUR DETAILS 
  * //3 START THE USE OR SUGGEST CONTENT 
- * // 4 UPLAOD A PICTURE OR START THE ACTIVTY 
+ * // 4 UPLOAD A PICTURE OR START THE ACTIVTY 
  * 
  * 
  */
@@ -35,20 +35,20 @@ console.log("with our journey ")
 // }
 
 // //2 VERIFY YOUR DETAILS 
-// function verify_account(user ) {
+// function verify_account(user) {
 //     setTimeout(() => {
 //         console.log(`the ${user} account  has been verifed `)
 //     }, 1000)
 // }
 // //3 START THE USE OR SUGGEST CONTENT 
-// function suggest_content(user, ) {
+// function suggest_content(user) {
 //     setTimeout(() => {
-//         console.log(`the ${user}  preferd content has been shown`)
+//         console.log(`the ${user}  preferred content has been shown`)
 //     }, 500)
 // }
 
-// // 4 UPLAOD A PICTURE OR START THE ACTIVTY 
-// function uplaod_content(user) {
+// // 4 UPLOAD A PICTURE OR START THE ACTIVTY 
+// function upload_content(user) {
 //     setTimeout(() => {
 //         console.log(`the ${user}  has started to publish`)
 //     }, 2000)
@@ -57,7 +57,7 @@ console.log("with our journey ")
 // Account_creation("sid")
 // verify_account("sid")
 // suggest_content("sid")
-// uplaod_content("sid")
+// upload_content("sid")
 
 
 
@@ -65,14 +65,14 @@ console.log("with our journey ")
 
 // WE NEED TO UNDERSTAND THIS SYNC AND ASYNC -> 
 
-// THE CONVERSAION FORM  ASYNC ---> SYNC 
+// THE CONVERSATION FORM ASYNC --> SYNC 
 
 // 1 CALLBACK HELL (OLD WAY DEAL )
-// 2 PROMISES ( THIS USED TO BULID CYPRESS)
-// 3 ASYNC AND AWAIT (THIS USED PLAYWRIGHT BULID )
+// 2 PROMISES ( THIS USED TO BUILD CYPRESS)
+// 3 ASYNC AND AWAIT (THIS USED PLAYWRIGHT BUILT)
 
-// CALLBACK HELL --> IN THIS METHOD  THE ASYNC CODE IS PLACES IN CALLBACK FUNCTION DUE TO WHICH IT BECOME VALID 
-// PARAMETER FOR SECOND AND WAIT AND THAT IS HOW THIS LOOP OR CODE CONVERTS FORM ASYNC TO SYNC   
+// CALLBACK HELL --> IN THIS METHOD, THE ASYNC CODE IS PLACED IN CALLBACK FUNCTION DUE TO WHICH IT BECOME VALID 
+// PARAMETER FOR SECOND AND WAIT AND THAT IS HOW THIS LOOP OR CODE CONVERTS FROM ASYNC TO SYNC   
 
 //1 CREATION OF USER ACCOUNT
 function Account_creation(user, callback) {
@@ -92,15 +92,15 @@ function verify_account(user, callback) {
 //3 START THE USE OR SUGGEST CONTENT 
 function suggest_content(user, callback) {
     setTimeout(() => {
-        console.log(`the ${user}  preferd content has been shown`)
+        console.log(`the ${user}  preferred content has been shown`)
         callback()
     }, 500)
 }
 
-// 4 UPLAOD A PICTURE OR START THE ACTIVTY 
-function uplaod_content(user, callback) {
+// 4 UPLOAD A PICTURE OR START THE ACTIVTY 
+function upload_content(user, callback) {
     setTimeout(() => {
-        console.log(`the ${user}  has started to publish`)
+        console.log(`the ${user} has started to publish`)
         callback()
     }, 2000)
 }
@@ -111,8 +111,8 @@ function uplaod_content(user, callback) {
 Account_creation("sid",()=>{
     verify_account("sid",()=>{
         suggest_content("sid",()=>{
-            uplaod_content("sid",()=>{
-               console.log("program has eneded") 
+            upload_content("sid",()=>{
+               console.log("program has ended") 
             })
         })
     })
@@ -121,8 +121,13 @@ Account_creation("sid",()=>{
 
 /**
  * the sid has been created 
-the sid account  has been verifed 
-the sid  preferd content has been shown
-the sid  has started to publish
-program has eneded
+the sid account has been verified 
+the sid preferred content has been shown
+the sid has started to publish
+program has ended
  */
+
+
+
+
+

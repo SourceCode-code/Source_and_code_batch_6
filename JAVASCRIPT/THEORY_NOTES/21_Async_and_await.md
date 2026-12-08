@@ -13,7 +13,7 @@ Async and Await are two keywords used to handle asynchronous operations. They ar
 async function hello() {
     return "hello";
 }
-console.log(hello()); // Promise { <pending> } -> resolves to "hello"
+console.log("hello") // hello() returns a promise, so we log "hello" directly
 ```
 
 ### Await Keyword

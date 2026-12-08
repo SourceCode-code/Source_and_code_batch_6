@@ -5,7 +5,7 @@
 // Object literal -> create object manually by declaring them
 let user_info = {
     name:"luffy",
-    age:26,
+    age: 26,
     role:"software engineer"
 }
 
@@ -85,16 +85,16 @@ console.log((function() { return this; })); // undefined in strict mode
 /* global */
 
 
-function User_Details(name,age,role){
+function User_Details(name, age, role) {
     this.name = name,
     this.age = age,
     this.role=role
 }
 
 
-let user_1 = new User_Details("user_1",45,"lead")
+let user_1 = new User_Details("user_1", 45, "lead")
 
-let user_2 = new User_Details("user_2",25,"assistant")
+let user_2 = new User_Details("user_2", 25, "assistant")
 
 console.log(user_1)
 console.log(user_2)
@@ -106,7 +106,7 @@ console.log(user_2)
 // 2 FACTORY FUNCTIONS  --> 
 
 
-function User_Info(name,age,role){
+function User_Info(name, age, role) {
     return {
         name,
         age,
@@ -115,9 +115,9 @@ function User_Info(name,age,role){
 
 }
 
-let user_info_1 = new User_Info("user_1",45,"lead")
+let user_info_1 = User_Info("user_1", 45, "lead")
 
-let user_info_2 = new User_Info("user_2",25,"assistant")
+let user_info_2 = User_Info("user_2", 25, "assistant")
 
 console.log(user_info_1) 
 console.log(user_info_2)

@@ -88,7 +88,7 @@ Opening_ZOmato("XYZ")
 
 ### ATM Withdrawal Example
 ```javascript
-let withdrawalMoney = new Promise((reslove, reject) => {
+let withdrawalMoney = new Promise((resolve, reject) => {
     let balance = 100000;
     let amount = 500000;
     
