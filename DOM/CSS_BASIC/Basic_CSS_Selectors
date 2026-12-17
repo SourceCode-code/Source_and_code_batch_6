@@ -1,0 +1,89 @@
+//Selector --> they are used to find unique elemets on the webpage so we can perform action and asseration 
+
+starting
+
+       atrrtibute="value"
+                                                                                                                                                           text
+                                                                                                                                                                ending tag      
+<input type="submit" class="submit-button btn_action" data-test="login-button" id="login-button" name="login-button" value="Login" fdprocessedid="b771l6">login</input>
+
+
+
+CSS SELCTORS --> highly used selectors with modern tools (cypress and playwright)
+
+
+basic of css selector 
+
+in css selector how to create a unique 
+
+// TAGNAME
+// BY CLASS TAGNAME
+// BY id
+// BY atrrtibute AND VALUE 
+// GENERAL FORMULA 
+
+//NOTE ANY SPACE BETWEEN THE TWO SELECTOR WILL DENOTE A PARNET CHILD TRAVELING 
+
+
+// GOAL IS TO ALWAYS HAve UNIQUE SELECTOR
+
+
+
+// TAGNAME
+
+
+<head><meta charset="utf-8"><link rel="icon" href="/favicon.ico"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="Sauce Labs Swag Labs app"><link rel="apple-touch-icon" href="/icon/icon-192x192.png"><link rel="manifest" href="/manifest.json"><script type="text/javascript">!function(n){if("/"===n.search[1]){var a=n.search.slice(1).split("&").map(function(n){return n.replace(/~and~/g,"&")}).join("?");window.history.replaceState(null,null,n.pathname.slice(0,-1)+a+n.hash)}}(window.location)</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500"><title>Swag Labs</title><script defer="defer" src="/static/js/main.bcf4bc5f.js"></script><link href="/static/css/main.8a7d64a1.css" rel="stylesheet"></head>
+
+
+// FIND SELECTOR FOR TITLE USING TAGENAME 
+
+title
+
+
+// BY CLASS 
+
+<input class="input_error form_input" placeholder="Username" type="text" data-test="username" id="user-name" name="user-name" autocorrect="off" autocapitalize="none" value="" fdprocessedid="9f9kve">
+
+//APPORACH NUMBER 1 
+
+USE DOT 
+
+.CALSS VALUE 
+
+.form_input
+
+TO USE A WHOLE CLASS YOU CAN 
+
+submit-button btn_action
+
+REPLACE SPACE IN CALSS VALUES WITH .
+AND PUT A . AT THE START 
+
+
+
+// ID ->
+
+<input type="submit" class="submit-button btn_action" data-test="login-button" id="login-button" name="login-button" value="Login" fdprocessedid="b771l6">
+
+COPY THE ID VALUE AND PLACE # BEFORE IT 
+
+#login-button
+
+
+
+// BY atrrtibute AND VALUE 
+
+// JUST PUT THE ATTRIBUTE AND VALUE PAIR IN AN ARRAY 
+
+[id="login-button"]
+[name="login-button"]
+[class="submit-button btn_action"]
+
+
+
+// GENERAL FORMULA 
+
+TAGNAME[ATTRIBUTE="ATTRITUBUTE VALUE"]
+
+
+input[id="login-button"]
