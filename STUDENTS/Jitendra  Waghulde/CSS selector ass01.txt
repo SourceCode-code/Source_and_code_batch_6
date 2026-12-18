@@ -1,0 +1,28 @@
+CSS assignment on Amazon.in
+
+// BY atrrtibute AND VALUE 
+
+[placeholder="Search Amazon.in"]
+
+General formula:
+
+for logo
+
+a[href="/ref=nav_logo"]
+
+
+//By class
+
+Use of whole class
+
+Cart
+
+.nav-cart-icon.nav-sprite
+
+
+
+// By ID
+
+Update location 
+
+#glow-ingress-line2
