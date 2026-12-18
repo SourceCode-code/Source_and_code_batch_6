@@ -1,0 +1,140 @@
+
+https://www.webdriveruniversity.com/Contact-Us/contactus.html
+
+
+CSS Selectors
+
+1. CONTACT US
+
+By Tag Name
+h2
+
+
+By Attribute and Value
+[class="section_header"]
+[name="contactme"]
+
+
+By General Formula / TAGNAME[ATTRIBUTE="ATTRITUBUTE VALUE"]
+
+h2[name="contactme"]
+h2[class="section_header"]
+
+
+2. First Name
+
+By Attribute & Value: 
+
+[name="first_name"]
+[placeholder="First Name"]
+[autocomplete="off"]
+
+
+By General Formula 
+
+input[name="first_name"]
+input[placeholder="First Name"]
+input[autocomplete="off"]
+
+
+3. Last Name
+
+By Attribute & Value: 
+[name="last_name"]
+[placeholder="Last Name"]
+
+By General Formula 
+input[name="last_name"]
+input[placeholder="Last Name"]
+
+
+4. Email Address
+
+By Attribute & Value: 
+
+[name="email"]
+input[placeholder="Email Address"]
+
+
+By General Formula 
+
+input[name="email"]
+input[placeholder="Email Address"]
+
+
+
+5. Comments
+
+By Attribute & Value: 
+
+[name="message"]
+[placeholder="Comments"]
+
+
+By General Formula 
+
+textarea[name="message"]
+textarea[placeholder="Comments"]
+
+
+6. RESET button
+
+By Attribute & Value: 
+
+[value="RESET"]
+
+
+By General Formula 
+
+input[value="RESET"]
+
+
+
+7. SUBMIT button
+
+By Attribute & Value: 
+
+[value="SUBMIT"]
+
+By General Formula 
+
+input[value="SUBMIT"]
+
+
+
+
+
+
+Css Selector for Amazon search bars
+
+
+By Attribute & Value: 
+
+[id="twotabsearchtextbox"]
+[name="field-keywords"]
+[placeholder="Search Amazon.in"]
+[aria-label="Search Amazon.in"]
+
+
+By General Formula 
+
+input[id="twotabsearchtextbox"]
+input[name="field-keywords"]
+input[placeholder="Search Amazon.in"]
+
+
+
+
+Css Selectors for Flipkart search bars
+
+Attribute & Value wise  (Not Unique 1/2)
+
+[name="q"]
+[placeholder="Search for Products, Brands and More"]
+
+
+General Formula wise (Not unique 1/2)
+
+input[name="q"]
+input[title="Search for Products, Brands and More"]
+input[placeholder="Search for Products, Brands and More"]
