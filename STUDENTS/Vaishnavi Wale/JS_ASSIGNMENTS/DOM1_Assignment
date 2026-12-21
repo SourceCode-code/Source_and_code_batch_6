@@ -1,0 +1,31 @@
+
+Find unique element on the web page? 
+
+Website link : https://www.webdriveruniversity.com/Contact-Us/contactus.html
+
+// First Name --> 
+
+<input name="first_name" type="text" class="feedback-input" placeholder="First Name">
+
+// Last Name -->
+
+<input name="last_name" type="text" class="feedback-input" placeholder="Last Name">
+
+// Email Address -->
+
+//input[name="email"]
+<input name="email" type="text" class="feedback-input" placeholder="Email Address">
+
+
+// Comments --> 
+
+<textarea name="message" class="feedback-input" placeholder="Comments"></textarea>
+
+// Reset -->
+
+<input class="contact_button" type="reset" value="RESET">
+
+// Submit -->
+
+// [type= "submit"]
+<input class="contact_button" type="submit" value="SUBMIT">

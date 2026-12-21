@@ -1,0 +1,23 @@
+JavaScript Logical Coding Questions
+1. Remove All Adjacent Duplicates in a String.
+2. Rotate an Array to the Right by a Given Number.
+3. Validate PAN Number Format Using Regex.
+4. Find the Occurrence of a Character Appearing a Specific Number of Times.
+5. Find Pairs in an Array That Sum Up to a Target Value.
+6. Check Whether a Number Is Prime.
+7. Generate a Random 12-Digit Aadhaar Number.
+8. Check Whether an Array Is Sorted.
+9. Find the Missing Number in an Array.
+10. Find the Largest Number in a String.
+11. Count the Occurrences of Each Word in a String.
+12. Merge Two Sorted Arrays.
+13. Add a Number to a Number Represented as an Array of Digits.
+14. Sort All Even Numbers to the Left and Odd Numbers to the Right.
+15. Reverse a String While Keeping the Positions of Spaces Unchanged.
+16. Validate Parentheses in a Given String.
+17. Find the First and Last Position of a Given Element in an Array.
+18. Find the Most Repeated Value in an Array.
+19. Find the Longest Common Prefix in an Array of Strings.
+20. Replace Characters Incrementally in a String.
+21. Add All Digits Present in a String.
+22. Change the Case of Every Character Alternately in a String.
