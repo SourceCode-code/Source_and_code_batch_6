@@ -1,6 +1,6 @@
 // ASYNC AND AWAIT ->
 /* 
-Async and Await are two keywords used to handle async operation 
+Async and Await are two keywords used to handle async operation
 
 They are built on top of promise
 
