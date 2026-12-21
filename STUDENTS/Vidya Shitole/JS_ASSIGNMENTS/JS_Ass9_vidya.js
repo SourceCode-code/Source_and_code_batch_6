@@ -160,17 +160,46 @@ console.log("SUM of all factors:", sum);       // print the SUM of all the facto
 //        expected ( PART B ) -> uppercase = 2 , lowercase = 8   ( J and S are the big ones )
 
 //**********************************************Answer : SECTION B : FOR LOOP --> Q5 ****************************************
+console.log(" ------------------- SECTION B : LOOP OVER A STRING :--> Q5-------------------")
 let info_str = "JavaScript"
-
-
+/*
+for (let i=0; i<info_str.length; i++)
+{
+  console.log(`${i} -> ${info_str[i]}`)      //PART A ->one char per line
+}
+*/
+let uppercaseCount = 0;
+let lowercaseCount = 0;
+for (let i = 0; i < info_str.length; i++) 
+    {
+    let char = info_str[i];
+      // Check if the character is a letter
+    if (char.match(/[a-z]/i)) { 
+        if (char === char.toUpperCase()) {
+            uppercaseCount++;
+        } else if (char === char.toLowerCase()) {
+            lowercaseCount++;
+        }
+    }
+console.log(`Uppercase letters: ${uppercaseCount}`);
+console.log(`Lowercase letters: ${lowercaseCount}`);
+    }
 //Q6 --> count the VOWELS ( a e i o u ) in the string ( starter below )
 //        HINT -> first .toLowerCase() the character -> otherwise "A" / "E" will be missed
 //                counter starts at 0 ( theory notes -> section 4.3 )
 //        expected -> 10
 //        TEST with -> change the string to "HELLO WORLD" ( expected -> 3 ) and re-check
 
+//**********************************************Answer : SECTION B : FOR LOOP --> Q6 ****************************************
 let v_str = "i love writing javascript loops" // expected -> 10
-
+let vowel_count = 0
+for (let i=0 ; i<v_str.length ; i++)
+{
+    let v_words = v_str[i].toLowerCase()
+    if(v_words==="a"||v_words==="e"||v_words==="i"||v_words==="o"||v_words==="u")
+        vowel_count++;
+}
+console.log("vowel count is",vowel_count)
 
 //Q7 --> count the WORDS without using ANY method ( no split / no trim )
 //        idea -> words = number of spaces + 1  ( the loop only COUNTS the spaces )
@@ -179,7 +208,9 @@ let v_str = "i love writing javascript loops" // expected -> 10
 //        expected -> 5
 //        THINK ( write in a comment ) -> ONE example string where this trick gives a WRONG answer
 
+//**********************************************Answer : SECTION B : FOR LOOP --> Q7 ****************************************
 let count_str = "loops make boring code interesting" // expected -> 5
+
 
 
 //Q8 --> REVERSE a string with a loop -> do NOT use .split / .reverse / .slice
@@ -191,7 +222,16 @@ let count_str = "loops make boring code interesting" // expected -> 5
 //                    tpircsavaj
 //        TEST with -> "madam" , "js" ( expected -> "sj" )
 
-let r_str = "javascript"
+//**********************************************Answer : SECTION B : FOR LOOP --> Q8 ****************************************
+console.log("REVERSE a string with a loop :")
+let str = "javascript"
+//let str = "madam";
+let reverse_Str = "";
+for (let i = str.length - 1; i >= 0; i--) {
+  reverse_Str += str[i];
+}
+console.log(str)
+console.log(reverse_Str)
 
 
 //Q9 --> PALINDROME check with a loop -> a word that reads the same forwards and backwards
@@ -202,19 +242,37 @@ let r_str = "javascript"
 //                 if a pair differs -> NOT a palindrome -> stop the loop with break
 //        TEST with -> "madam" , "racecar" , "hello" , "js"
 
-let p_str = "madam" // TEST with -> "hello" , "racecar"
+console.log("PALINDROME check with a loop ->")
+//let p_str = "madam" // TEST with -> "hello" , "racecar"
+let p_str = "racecar";
+let reverse = "";
 
+for (let i = p_str.length - 1; i >= 0; i--) {
+    reverse += p_str[i];
+}
+
+if (p_str === reverse) {
+    console.log(p_str + " is a palindrome");
+} else {
+    console.log(p_str + " is not a palindrome");
+}
 // ------------------- SECTION C : WHILE ( END POINT NOT KNOWN ) -------------------
 
-//Q10 --> SUM OF DIGITS -> starter -> let s_num = 47891
-//        print -> "Sum of digits of 47891 = 29"
+//Q10 --> f digits of 47891 = 29"
 //        HINT -> a number cannot be indexed like a string -> pull the LAST digit with  n % 10
 //                 then REMOVE the last digit -> n = Math.floor(n / 10) -> keep adding till n is 0
 //        TEST with -> 47891 ( 29 ) , 1000 ( 1 ) , 0 ( 0 -> a while loop runs 0 rounds for 0
 //                   -> write in a comment why that is still CORRECT )
 
-let s_num = 47891 // TEST with -> 1000 , 0
 
+//let s_num = 47891 // TEST with -> 1000 , 0
+const s_num = 47891;
+// Split into characters, convert to numbers, and reduce to a sum
+const sum1 = String(s_num)
+  .split('')
+  .reduce((acc, digit) => acc + Number(digit), 0);
+
+console.log(`Sum of digits of ${s_num} = ${sum1}`);
 
 //Q11 --> REVERSE THE NUMBER -> starter -> let rev_num = 12345
 //        print -> "12345 reversed = 54321"
@@ -223,7 +281,19 @@ let s_num = 47891 // TEST with -> 1000 , 0
 //                 start reversed at 0 , remove the digit from n , loop while n > 0
 //        TEST with -> 12345 ( 54321 ) , 7 ( 7 ) , 100 ( 1 -> WHY is the answer not 001 ? write it )
 
-let rev_num = 12345 // TEST with -> 7 , 100
+console.log("REVERSE THE NUMBER---------->")
+//        print -> "Sum oUM OF DIGITS -> starter -> let s_num = 47891
+let num = 12345    // TEST with -> 7 , 100
+let originalNum = num;
+let rev_num =0
+
+while (num > 0) {
+    let lastDigit = num % 10;               // Get the last digit (e.g., 5)
+    rev_num = (rev_num * 10) + lastDigit;   // Build the reversed number
+    num = Math.floor(num / 10);             // Remove the last digit from num
+}
+
+console.log(`${originalNum} reversed = ${rev_num}`);
 
 
 //Q12 --> FIBONACCI -> every term = sum of the previous 2 terms ( 0 , 1 , 1 , 2 , 3 , 5 , 8 ... )
@@ -233,8 +303,19 @@ let rev_num = 12345 // TEST with -> 7 , 100
 //                 print first , then shift -> first = second , second = next
 //        expected -> 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377    ( next would be 610 -> stop )
 
-let fib_a = 0
-let fib_b = 1
+console.log("FIBONACCI -> every term = sum of the previous 2 terms ( 0 , 1 , 1 , 2 , 3 , 5 , 8 ... )")
+let n1 = 0;
+let n2 = 1;
+
+console.log(n1);      // Print the first term (0)
+
+while (n2 < 500) {
+  console.log(n2);
+  let nextTerm = n1 + n2;
+  n1 = n2;
+  n2 = nextTerm;
+}
+
 // TEST -> do not forget the FIRST term ( 0 ) -> print it before the loop or inside round 1
 
 
@@ -246,7 +327,18 @@ let fib_b = 1
 //                 keep a counter outside , double the value and increase the counter every round
 //        expected -> steps = 20 , final value = 1048576
 
-let dbl_num = 1
+console.log("Q-13  ---->  DOUBLE UNTIL IT PASSES ONE MILLION ------>")
+
+let value = 1;
+let count = 0;
+
+while (value <= 1000000) {
+    value *= 2; // Keep doubling
+    count++;    // Count the doublings
+}
+
+console.log("Total doublings needed:", count); 
+console.log("Final value:", value);
 
 
 
@@ -259,8 +351,17 @@ let dbl_num = 1
 //                 write in a comment WHY a normal while loop fails for 0 here ( it would print 0 digits )
 //        TEST with -> 47891 ( 5 ) , 1000 ( 4 ) , 0 ( 1 )
 
-let d_num = 47891 // TEST with -> 1000 , 0
+console.log("------------------- SECTION D : DO...WHILE ( FIRST RUN GUARANTEED ) ---------------")
+let d_num = 47891               // TEST with -> 1000 , 0
+let temp = Math.abs(d_num);     // Use absolute value to handle negative numbers
+let count_digits = 0;
 
+do {
+    count_digits++;
+    temp = Math.floor(temp / 10); // Remove the last digit
+} while (temp > 0);
+
+console.log(`${d_num} has ${count_digits} digits`);
 
 //Q15 --> ATM MENU simulation with do...while ->
 //        a menu must be SHOWN at least once before the user does anything -> that is exactly
@@ -278,9 +379,46 @@ let d_num = 47891 // TEST with -> 1000 , 0
 //                 INSIDE the loop : 1) SET the choice of that round with if ( round === 1 ) ...
 //                 2) print the matching message   3) round++
 //                 condition -> while ( choice !== 5 )
+/*
+console.log("Q15 --> ATM MENU simulation with do...while ->")
+const simulatedChoices=""
+let roundCounter = 0;
+let choice;
 
-let round = 1
-let choice = 0
+do {
+    // 1. Show the ATM Menu (Guaranteed to run at least once)
+    console.log("\n=== ********* ATM MENU ******** ===");
+    console.log("1. Deposit");
+    console.log("2. Check Balance");
+    console.log("3. Withdraw");
+    console.log("4. Transfer");
+    console.log("5. Exit");
+    console.log("=================");
+
+    // 2. Simulate the user picking an option based on the current round
+    choice = simulatedChoices[roundCounter];
+    console.log(`Round ${roundCounter + 1}: User selects option [${choice}]`);
+
+    // 3. Handle the selected choice
+    switch (choice) {
+        case 1:
+            console.log("Action: Executing Deposit function...");
+            break;
+        case 2:
+            console.log("Action: Displaying current Balance...");
+            break;
+        case 5:
+            console.log("Action: Thank you for using the ATM. Goodbye!");
+            break;
+        default:
+            console.log("Action: Invalid option selected.");
+    }
+
+    // Move to the next simulated round
+    roundCounter++;
+
+} while (choice !== 5);     // The loop stops immediately when choice is 5
+*/
 
 
 // ------------------- SECTION E : NESTED LOOPS & PATTERNS -------------------
@@ -302,8 +440,34 @@ let choice = 0
 //        PART B -> WITHOUT methods -> nested loop , build every row with row += i
 //        HINT -> outer loop = rows ( i from 1 -> 4 ) , the INNER loop runs i times
 //                 ( a fixed inner count = every row the same length = wrong -> mistakes table )
+console.log("------------------- SECTION E : NESTED LOOPS & PATTERNS [Q-16] -------------------")
 
-
+// WITH methods -> String(i).repeat(i) repeats the digit i times
+/*
+for (let j =1; j<=4; j++)
+{
+    console.log(String(j).repeat(j))
+}
+*/
+// WITHOUT using methods -> build every row with a nested loop
+/*
+const rows = 5;
+for (let i = 1; i <= rows; i++) {
+  let line = "";
+  for (let j = 1; j <= i; j++) {
+    line += j;
+  }
+  console.log(line);
+}*/
+console.log("**************************************")
+for (let i = 1; i <= 4; i++) {
+  let num = '';
+  for (let j = 1; j <= i; j++) {
+   
+    num += i;
+  }
+  console.log(num);
+}
 //Q17 --> print this RIGHT ALIGNED triangle ( 4 rows ) -> each row = SPACES first , then stars
 //
 //        "   *"
@@ -316,6 +480,26 @@ let choice = 0
 //        NOTE -> spaces are INVISIBLE in the output -> first print with the quotes to count them ,
 //                 then remove the quotes ( the quotes are NOT part of the pattern )
 
+console.log("------------------- SECTION E : NESTED LOOPS & PATTERNS [Q-17] -------------------")
+let rows = 4;
+
+// pattern variable carries the final pattern in string format
+let pattern = "";
+
+// outer loop runs for `rows` no. of times
+for (let n = 1; n <= rows; n++) {
+   // Inner loop - I -> prints spaces
+   for (let space = 1; space <= rows - n; space++) {
+      pattern += " ";
+   }
+
+   // Inner Loop - II -> prints stars
+   for (let num = 1; num <= n; num++) {
+      pattern += "*";
+   }
+   pattern += "\n";
+}
+console.log(pattern);
 
 //Q18 --> print this number pyramid ( 5 rows ) ->
 //
@@ -329,6 +513,23 @@ let choice = 0
 //                 i = 1 -> 4 spaces + 1 digit   |   i = 5 -> 0 spaces + 9 digits
 //                 one inner loop for the spaces , another for the digits
 //        CHECK -> the row widths grow like 5 , 6 , 7 , 8 , 9 characters -> only then it is a pyramid
+
+console.log("------------------- SECTION E : NESTED LOOPS & PATTERNS [Q-18] -------------------")
+for (let i = 1; i <= 5; i++)    //First loop (i) controls the rows.
+    {
+    let row = "";
+
+    for (let j = 1; j <= 5 - i; j++)    //Second loop (j) prints spaces.
+        {
+        row += " ";
+        }
+
+    for (let k = 1; k <= (2 * i - 1); k++)    //Third loop (k) prints the row number 2 * i - 1 times.
+    {
+        row += i;
+        }
+        console.log(row);
+    }
 
 // ------------------- SECTION F : break & continue -------------------
 
@@ -350,19 +551,37 @@ let choice = 0
 //        HINT -> divisible by both -> ( n % 7 === 0 && n % 11 === 0 ) -> think LCM ( 7 x 11 )
 //        expected -> first number = 77 , rounds run = 77 , rounds without break = 500
 
+console.log("------------------- SECTION E : NESTED LOOPS & PATTERNS [Q-20] -------------------")
+for (let i = 1; i <= 500; i++) {
+    if (i % 7 === 0 && i % 11 === 0) {
+        console.log("First number:", i);
+        break;
+    }
+}
 
 // ------------------- SECTION G : INTERVIEW -> PREDICT THE OUTPUT ( write the answer FIRST ) -------------------
 
 //Q21 --> INTERVIEW -> when do you choose for vs while vs do...while ? answer in 3 short lines
 //        ( theory notes -> section 8 comparison table )
 
+/*
+for -> condition checked - before every round (in the header)	 -> use- counting, patterns, tables
+while -> condition checked - before every round -> use -"keep doing X until something changes"
+do...while -> condition checked -after every round  -> use -run once, then decide if it repeats
+*/
 
 //Q22 --> PREDICT -> why does this hang ? write your answer FIRST , then run it CAREFULLY
 //        for (let i = 0; i >= 0; i++) { console.log(i) }
 //        HINT -> the direction must move towards the condition becoming FALSE ( direction trap )
 //        IMPORTANT -> keep this line COMMENTED while testing this file , otherwise the
 //                     assignment itself never finishes ( stop a running program with Ctrl + C )
-
+console.log("------------------- SECTION F : break & continue  [Q-22] -------------------")
+//This loop hangs because it creates an infinite loop where the loop condition i >= 0 is always true.
+/*for (let i = 0; i >= 0; i++) 
+    { 
+        console.log(i)
+    }
+        */
 
 //Q23 --> PREDICT -> what is wrong here ? ( write the answer as a comment , then prove it )
 //        let name_str = "javascript"
