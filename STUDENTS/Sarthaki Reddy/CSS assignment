@@ -1,0 +1,64 @@
+https://www.webdriveruniversity.com/Contact-Us/contactus.html-
+
+first_name-
+input[name="first_name"]
+
+last_name-
+input[name="last_name"]
+
+email
+input[name="email"]
+
+reset button
+input[value="RESET"]
+
+submit button
+input[type="submit"]
+
+
+https://www.amazon.in
+
+cart-(by class name)
+."nav-cart-count nav-cart-0 nav-progressive-attribute nav-progressive-content"
+
+search icon in text box (by id)
+#nav-search-submit-button
+
+update location(by id)
+#.nav-global-location-popover-link
+
+amazon logo (by id)
+#nav-logo-sprites
+
+language selection
+div[id="icp-nav-flyout"]
+
+Flipkart-
+by title-
+input[title="Search for Products, Brands and More"]
+
+fashion tab
+by class 
+.v1zwn21n v1zwn29 _1psv1zeb9 _1psv1ze0
+
+mobile tab
+by class-
+.v1zwn21n v1zwn29 _1psv1zeb9 _1psv1ze0
+
+more option
+span[class="v1zwn28"]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
