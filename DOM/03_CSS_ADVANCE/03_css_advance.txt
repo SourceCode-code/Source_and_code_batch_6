@@ -1,0 +1,90 @@
+CSS ADVANCE SELECTORS 
+
+1 TABLE SELECTORS
+2 PARTICAL SELECTORS 
+
+TABLE STRUCTURE 
+
++------------------------------------------------------+
+|                      <table>                         |
++------------------------------------------------------+
+|                                                      |
+|  +----------------------------------------------+    |
+|  |                   <thead>                    |    |
+|  |  +--------------------------------------+    |    |
+|  |  | <tr>                                 |    |    |
+|  |  | +-----------+-----------+-----------+ |   |    |
+|  |  | |   <th>    |   <th>    |   <th>    | |   |    |
+|  |  | +-----------+-----------+-----------+ |   |    |
+|  |  +--------------------------------------+    |    |
+|  +----------------------------------------------+    |
+|                                                      |
+|  +----------------------------------------------+    |
+|  |                   <tbody>                    |    |
+|  |  +--------------------------------------+    |    |
+|  |  | <tr>                                 |    |    |
+|  |  | +-----------+-----------+-----------+ |   |    |
+|  |  | |   <td>    |   <td>    |   <td>    | |   |    |
+|  |  | +-----------+-----------+-----------+ |   |    |
+|  |  +--------------------------------------+    |    |
+|  |                                              |    |
+|  |  +--------------------------------------+    |    |
+|  |  | <tr>                                 |    |    |
+|  |  | +-----------+-----------+-----------+ |   |    |
+|  |  | |   <td>    |   <td>    |   <td>    | |   |    |
+|  |  | +-----------+-----------+-----------+ |   |    |
+|  |  +--------------------------------------+    |    |
+|  +----------------------------------------------+    |
+|                                                      |
+|
+|                                                      |
++------------------------------------------------------+
+
+
+:nth-child(childnumber) --> here the method is used to find a particular child form a parent
+
+travsing -> travelling (you go form parent to child to get the selector it is called )
+
+
+
+
+
+<table class="table table-light traversal-table">
+          <thead>
+            <tr class="bg-primary">
+              <th scope="col">#</th>
+              <th scope="col">First</th>
+              <th scope="col">Last</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="bg-info">
+              <th scope="row">1</th>
+              <td>Andy</td>
+              <td>Otto</td>
+            </tr>
+            <tr class="bg-info">
+              <th scope="row">2</th>
+              <td>Jacob</td>
+              <td>Jones</td>
+            </tr>
+            <tr class="bg-info">
+              <th scope="row">3</th>
+              <td>Larry</td>
+              <td>Scott</td>
+            </tr>
+          </tbody>
+        </table>
+
+
+        if you need to find a particular td example andy -->  table[class="table table-light traversal-table"] tbody tr:nth-child(1) td:nth-child(2)
+
+
+
+
+
+        //partial selector  table table-light traversal-tab
+
+        starting ->[class^="table table-light traversal-table"] [attr ^="stgarting value"]
+        ending  ->[class$="table table-light traversal-table"]  [attr $="ending value"]
+        anypart ->[class*="table table-light traversal-table"]  [attr *="any value"]
