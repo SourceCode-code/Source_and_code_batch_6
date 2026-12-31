@@ -14,6 +14,7 @@ ABOSULTE XPATH :-
 
 
 RELATIVE XPATH :- 
+
 1 STARTS FORM ANYWHERE IN THE DOCUMENT (//)
 2 USES ATTRIBUTE OR REALTIONSHIPS TO LOCATE THE ELEMENT 
 3 MORE ROBUST AND FEXILBLE 
@@ -53,3 +54,4 @@ A) GENERAL FORMULA
 <input type="submit" class="submit-button btn_action" data-test="login-button" id="login-button" name="login-button" value="Login" fdprocessedid="eitg0h">
 
 //input[@data-test="login-button"]
+

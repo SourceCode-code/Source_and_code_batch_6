@@ -1,0 +1,28 @@
+// ADVANCE XPATH 
+
+1 FIND THE ELEMENT USING VISISIBLE TEXT ON THE PAGE
+
+//TAGNAME[FUNCTIONNAME()=VALUE]
+
+//ELEMENT -> <h2 name="contactme" class="section_header">CONTACT US</h2>
+
+//SELECTOR -> //h2[text()="CONTACT US"]
+
+NOTE:- THIS FUNCTION WILL ONLY WORK WHEN THE TEXT IS PRESENT IN THE DOM (BETWEEN STARTING AND ENDING TAG)
+// 1 IT MATCHES THE EXTACT TEXT IN THE DOM 
+
+
+//2 FIND THE ELEMENT BY PARTICAL TEXT 
+
+//ELEMENT -> <h2 name="contactme" class="section_header">CONTACT US</h2>
+
+//SELECTOR -> //h2[contains(text(),textvalue)]
+
+
+// HOW TO IDNEFTY THE ELEMENT WITH CONSTANT STARTING PARAMTER OF ATRRIBUTE 
+
+ELEMENT -->
+<input name="first_name" type="text" class="feedback-input" placeholder="First Name" fdprocessedid="bga82g">
+
+SELECTOR -->
+//input[starts-with(@name,"first")]
