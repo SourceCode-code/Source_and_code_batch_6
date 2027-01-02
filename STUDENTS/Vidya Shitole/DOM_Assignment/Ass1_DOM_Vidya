@@ -1,0 +1,38 @@
+// DOM -  Assignment 1  --> Dec 2026 By VS
+
+//DOM  ->  xpath  -> Find the unique element on the web page using attribute
+
+Website/ URL: https://www.webdriveruniversity.com/
+https://www.webdriveruniversity.com/Contact-Us/contactus.html
+
+//1. First Name Field -> 
+
+<input name="first_name" type="text" class="feedback-input" placeholder="First Name">       //copy element
+[name="first_name"]                                                                         //css selector for first name
+
+//2. Last Name Field->
+
+<input name="last_name" type="text" class="feedback-input" placeholder="Last Name">
+[placeholder="Last Name"]                                                                      //css selector for last name
+
+//3. Email Address Field ->
+
+<input name="email" type="text" class="feedback-input" placeholder="Email Address">
+input[name="email"]                                                                            //css selector for email
+[name="email"]
+
+//4. Comments section -> 
+
+<textarea name="message" class="feedback-input" placeholder="Comments"></textarea>
+[name="message"]                                                                               //css selector for comment
+
+// Reset Button ->
+
+<input class="contact_button" type="reset" value="RESET">
+[type="reset"]
+input[type="reset"]        //using general formula --> Tagname[attribute="attribute value]      //css selector for Reset button
+
+// Submit Button->
+
+<input class="contact_button" type="submit" value="SUBMIT">
+input[type= "submit"]      //using general formula --> Tagname[attribute="attribute value]         //css selector for Submit button
